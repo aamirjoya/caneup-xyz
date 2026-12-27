@@ -47,10 +47,10 @@
     "publisher": {
       "@type": "Organization",
       "name": "CaneUp — गन्ना किसान पोर्टल",
-      "url": "https://upcaneup.info/",
+      "url": "https://caneup.xyz/",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://upcaneup.info/images/logo-square.png",
+        "url": "https://caneup.xyz/images/logo-square.png",
         "width": 512,
         "height": 512
       }
@@ -172,7 +172,7 @@
 <amp-story
     title="{{ .Title }}"
     publisher="CaneUp — गन्ना किसान पोर्टल"
-    publisher-logo-src="https://upcaneup.info/images/logo-square.png"
+    publisher-logo-src="https://caneup.xyz/images/logo-square.png"
     poster-portrait-src="{{ .Params.featured_image | absURL }}"
     poster-landscape-src="{{ .Params.featured_image | absURL }}"
     poster-square-src="{{ .Params.featured_image | absURL }}"
@@ -190,7 +190,7 @@
     <amp-story-grid-layer template="vertical">
       <div class="cover-logo" animate-in="fade-in" animate-in-duration="0.4s">
         <amp-img width="44" height="44" layout="fixed" class="logo"
-            src="https://upcaneup.info/images/logo.png"
+            src="https://caneup.xyz/images/logo.png"
             alt="CaneUp">
         </amp-img>
       </div>
@@ -217,8 +217,8 @@
       {{ if or $slide.title $slide.subtitle }}
       <amp-story-grid-layer class="slide-bottom gradient-overlay" template="vertical">
         <div>
-          {{ if $slide.title }}<h2 animate-in="fly-in-bottom" animate-in-duration="0.6s" animate-in-delay="0.15s">{{ $slide.title }}</h2>{{ end }}
-          {{ if $slide.subtitle }}<p class="summary" animate-in="fade-in" animate-in-duration="0.6s" animate-in-delay="0.3s">{{ $slide.subtitle }}</p>{{ end }}
+          {{ if $slide.title }}<h2 animate-in="fly-in-bottom" animate-in-duration="0.6s" animate-in-delay="0.15s">{{ $slide.title | replaceRE "upcaneup\\.info" "caneup.xyz" }}</h2>{{ end }}
+          {{ if $slide.subtitle }}<p class="summary" animate-in="fade-in" animate-in-duration="0.6s" animate-in-delay="0.3s">{{ $slide.subtitle | replaceRE "upcaneup\\.info" "caneup.xyz" }}</p>{{ end }}
         </div>
       </amp-story-grid-layer>
       {{ end }}
@@ -237,8 +237,8 @@
       {{ if or $slide.title $slide.subtitle }}
       <amp-story-grid-layer class="slide-bottom gradient-overlay" template="vertical">
         <div>
-          {{ if $slide.title }}<h2 animate-in="fly-in-bottom" animate-in-duration="0.6s" animate-in-delay="0.15s">{{ $slide.title }}</h2>{{ end }}
-          {{ if $slide.subtitle }}<p class="summary" animate-in="fade-in" animate-in-duration="0.6s" animate-in-delay="0.3s">{{ $slide.subtitle }}</p>{{ end }}
+          {{ if $slide.title }}<h2 animate-in="fly-in-bottom" animate-in-duration="0.6s" animate-in-delay="0.15s">{{ $slide.title | replaceRE "upcaneup\\.info" "caneup.xyz" }}</h2>{{ end }}
+          {{ if $slide.subtitle }}<p class="summary" animate-in="fade-in" animate-in-duration="0.6s" animate-in-delay="0.3s">{{ $slide.subtitle | replaceRE "upcaneup\\.info" "caneup.xyz" }}</p>{{ end }}
         </div>
       </amp-story-grid-layer>
       {{ end }}
@@ -312,7 +312,7 @@
     <amp-story-grid-layer class="next-slide-bottom gradient-overlay" template="vertical">
       <div class="fade-in">
         <p class="thanks">पढ़ने के लिए धन्यवाद!</p>
-        <h2>upcaneup.info पर और देखें</h2>
+        <h2>caneup.xyz पर और देखें</h2>
       </div>
     </amp-story-grid-layer>
     <amp-story-cta-layer>
