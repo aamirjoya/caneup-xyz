@@ -23,3 +23,5 @@ production branch was switched to `upcaneup-info` (branch name kept to avoid
 history rewrite; it is the live publishing branch for caneup.xyz). Fresh
 articles publish to caneup.xyz. Old article body links to upcaneup.info are
 rewritten at build time by layouts/_default/_markup/render-link.html.
+
+Production deployment trigger: caneup-xyz3 production branch switched to upcaneup-info on 2026-12-27.
