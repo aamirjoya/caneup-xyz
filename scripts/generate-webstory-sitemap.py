@@ -2,7 +2,7 @@
 """Regenerate static/webstory-sitemap.xml from content/webstories/*.md.
 
 Portable: repo-relative paths (works on Linux and Windows), base URL from
-BASE_URL env (default https://upcaneup.info). Run from anywhere:
+BASE_URL env (default https://caneup.xyz). Run from anywhere:
     python3 scripts/generate-webstory-sitemap.py
 """
 import glob
@@ -12,7 +12,7 @@ import sys
 from xml.sax.saxutils import escape
 
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-BASE_URL = os.environ.get("BASE_URL", "https://upcaneup.info").rstrip("/")
+BASE_URL = os.environ.get("BASE_URL", "https://caneup.xyz").rstrip("/")
 WS_DIR = os.path.join(REPO_ROOT, "content", "webstories")
 OUT_FILE = os.path.join(REPO_ROOT, "static", "webstory-sitemap.xml")
 
@@ -66,7 +66,7 @@ def main():
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"',
         '        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">',
-        '  <!-- Dedicated Web Stories XML Sitemap for upcaneup.info -->',
+        '  <!-- Dedicated Web Stories XML Sitemap for caneup.xyz -->',
     ]
     for ws in webstories:
         lines.append("  <url>")
