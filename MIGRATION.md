@@ -14,3 +14,12 @@ CaneUp after the 2026-11-06 migration from caneup.xyz.
 Sync: this branch is a snapshot of main as of 2026-11-06. New articles are
 still pushed to `main` by the publishing crons — keep this branch in sync
 until the crons are repointed (see the migration plan).
+
+## Reverse migration 2026-12-27 — back to caneup.xyz
+upcaneup.info domain band ho gaya (user, 2026-12-27). caneup.xyz is the live
+primary again: baseURL/canonicals/sitemaps point to https://caneup.xyz/, the
+caneup-redirect Worker routes were removed, and the caneup-xyz3 Pages project
+production branch was switched to `upcaneup-info` (branch name kept to avoid
+history rewrite; it is the live publishing branch for caneup.xyz). Fresh
+articles publish to caneup.xyz. Old article body links to upcaneup.info are
+rewritten at build time by layouts/_default/_markup/render-link.html.
