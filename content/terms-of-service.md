@@ -64,4 +64,4 @@ CaneUp वेबसाइट का इस्तेमाल करके, आ�
 
 अगर आपकी कोई समस्या है, तो हमसे संपर्क करें:
 - **ईमेल:** contact@caneup.xyz
-- **वेबसाइट:** https://upcaneup.info/contact/
+- **वेबसाइट:** https://caneup.xyz/contact/
