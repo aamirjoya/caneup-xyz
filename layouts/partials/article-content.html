@@ -208,7 +208,7 @@
 </div>
 
 <div class="art-body" id="artBody">
-{{ $content := .Content }}
+{{ $content := .Content | replaceRE "upcaneup\\.info" "caneup.xyz" }}
 {{ $related := slice }}
 {{ $cur := .Permalink }}
 {{ $curTags := .Params.tags | default slice }}
