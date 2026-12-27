@@ -195,7 +195,7 @@
       vibrate: [150, 80, 150],
       tag: 'caneup-welcome',
       data: {
-        url: 'https://upcaneup.info/'
+        url: 'https://caneup.xyz/'
       }
     };
     try {
